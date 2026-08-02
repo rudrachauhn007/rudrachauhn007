@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://github.com/thepratholic" target="_blank">
+  <a href="https://github.com/rudrachauhn007" target="_blank">
     <img src="https://readme-typing-svg.herokuapp.com?font=Consolas+&weight=600&duration=2000&pause=1000&center=true&vCenter=true&width=435&lines=Hi%2C+I+am+Rudra+Chauhan!;%3CCompetitive+Programmer%3E;%3CAvid+Learner%3E;%3CPassionate+about+Computer+Science%3E" alt="" />
   </a>
 
