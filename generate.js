@@ -4,7 +4,7 @@ const { spawnSync } = require('node:child_process');
 
 const LOGIN = 'rudrachauhn007';
 const DISPLAY_NAME = 'Rudra Chauhan';
-const ROLES = 'Competitive Programmer, AI/ML Enthusiast & Full-Stack Engineer.';
+const ROLES = 'Avid Learner, Competitive Programmer, AI/ML Enthusiast & Full-Stack Engineer.';
 const PITCH =
   'Turning ideas into intelligent solutions and making something great through Computer Vision, RAG pipelines, Deep Learning, and scalable web applications.';
 const HEADLINE = `${ROLES} ${PITCH}`; // full text: image alt text and the line under the hero
