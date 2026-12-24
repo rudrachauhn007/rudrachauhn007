@@ -10,15 +10,6 @@ const PITCH =
 const HEADLINE = `${ROLES} ${PITCH}`; // full text: image alt text and the line under the hero
 // The hero image only has room for two short lines, so it gets a shorter version.
 const HERO_LINE = ROLES;
-const SELECTED_REPOS = ['RAG-PIPELINE-ADITYA-BIRLA', 'body_tracking', 'MY_PORTFOLIO'];
-// Shown when a repo has no description on GitHub.
-const DESCRIPTION_FALLBACKS = {
-  'RAG-PIPELINE-ADITYA-BIRLA': 'Multimodal domain-specific AI research assistant: RAG pipeline with hybrid retrieval over research papers.',
-  body_tracking: 'Real-time browser body angle tracker using MediaPipe Pose Landmarker.',
-  MY_PORTFOLIO: 'Personal portfolio website.',
-};
-const RESERVED_PROJECT = 'Team OS';
-const RESERVED_DESCRIPTION = 'Role-based operations platform built for an EdTech company; not listed on my public GitHub.';
 const EMAIL = 'cr7chauhanrudra@gmail.com';
 const LINKEDIN_URL = 'https://www.linkedin.com/in/rudra-chauhan-cr7/'; // TODO: paste your LinkedIn URL, e.g. https://linkedin.com/in/your-handle
 const PORTFOLIO_URL = ''; // TODO: paste your portfolio URL (leave empty to hide the badge)
@@ -344,36 +335,12 @@ function languageShares(repos) {
     .map(([name, count]) => ({ name, bytes: count, share: total ? count / total : 0 }));
 }
 
-function selectedRepositories(allRepos) {
-  const byName = new Map(allRepos.map((repo) => [repo.name.toLowerCase(), repo]));
-  const selected = SELECTED_REPOS.map((name) => {
-    const repo = byName.get(name.toLowerCase());
-    return repo
-      ? { ...repo, description: repo.description || DESCRIPTION_FALLBACKS[repo.name], available: true }
-      : { name, description: 'Repository is not publicly available.', language: '', stars: 0, url: '', available: false };
-  });
-  selected.push({
-    name: RESERVED_PROJECT,
-    description: RESERVED_DESCRIPTION,
-    language: 'React · TypeScript · Node.js',
-    stars: 0,
-    url: '',
-    available: false,
-    reserved: true,
-  });
-  return selected;
-}
-
 function htmlEscape(value) {
   return String(value)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
-}
-
-function markdownEscape(value) {
-  return String(value).replace(/([\\`*_{}\[\]()#+!|>])/g, '\\$1');
 }
 
 function picture(dark, light, alt) {
@@ -402,22 +369,6 @@ function badgeLink(label, href, file) {
   return `<a href="${htmlEscape(href)}"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/${file}-dark.svg"><img alt="${htmlEscape(label)}" height="28" src="./assets/${file}-light.svg"></picture></a>`;
 }
 
-function renderOpenTabs(repos) {
-  const lines = ['#### Open tabs', ''];
-  repos.forEach((repo, index) => {
-    const tab = `\`TAB ${String(index + 1).padStart(2, '0')}\``;
-    const title = repo.available
-      ? `**[${markdownEscape(repo.name)}](${repo.url})**`
-      : `**${markdownEscape(repo.name)}**`;
-    const description = repo.description || 'Description not set on GitHub.';
-    lines.push(`- ${tab} ${title} · ${markdownEscape(description)}<br>`);
-    const language = repo.language || (repo.reserved ? 'Language pending' : 'Language not set on GitHub');
-    lines.push(`  <sub>${htmlEscape(language)} · ★ ${repo.stars}</sub>`);
-  });
-  lines.push('');
-  return lines.join('\n');
-}
-
 function cpAlt(cp) {
   if (!cp) return 'Competitive programming stats for Codeforces and LeetCode.';
   const parts = [];
@@ -443,7 +394,7 @@ function renderCompetitive(cp) {
     '',
     picture('cp-stats-dark.svg', 'cp-stats-light.svg', cpAlt(cp)),
     '',
-    `<p align="center"><sub><a href="https://codeforces.com/profile/${CODEFORCES_HANDLE}">Codeforces</a> · <a href="https://leetcode.com/u/${LEETCODE_USERNAME}/">LeetCode</a> · the Codeforces streak counts consecutive days with at least one submission.</sub></p>`,
+    `<p align="center"><sub><a href="https://codeforces.com/profile/${CODEFORCES_HANDLE}">Codeforces</a> · <a href="https://leetcode.com/u/${LEETCODE_USERNAME}/">LeetCode</a></sub></p>`,
     '',
   ].join('\n');
 }
@@ -465,7 +416,7 @@ function renderCredentials() {
   return ['#### Certifications and achievements', '', '<p align="center">', rows.join('\n'), '</p>', ''].join('\n');
 }
 
-function renderReadme(profile, featured, numbers, cp, showCp) {
+function renderReadme(profile, numbers, cp, showCp) {
   const topEpisode = numbers.episodes[0];
   const starLabel = numbers.stars === 1 ? 'star' : 'stars';
   const episodeText = topEpisode
@@ -490,7 +441,7 @@ function renderReadme(profile, featured, numbers, cp, showCp) {
     ),
     '',
     `<p align="center"><i>${htmlEscape(PITCH)}</i></p>`,
-    '<p align="center"><b>Computer Engineering student at BVM, Anand, Gujarat, India. Research Intern (Machine Learning) at SAC, ISRO, from December 2026.</b></p>',
+    '<p align="center"><b>Final Year Computer Engineering student at BVM, Anand, Gujarat, India. Research Intern (Machine Learning) at Space Applications Centre (ISRO).</b></p>',
     '<p align="center">',
     [
       PORTFOLIO_URL && badgeLink('Portfolio', PORTFOLIO_URL, 'portfolio-badge'),
@@ -530,7 +481,6 @@ function renderReadme(profile, featured, numbers, cp, showCp) {
     '',
     showCp ? renderCompetitive(cp) : '',
     renderCredentials(),
-    renderOpenTabs(featured),
     picture('adhd-end-dark.svg', 'adhd-end-light.svg', "A film slate snaps shut: that's a wrap. Thanks for your attention. I know it's a limited resource."),
     '',
   ].join('\n');
@@ -586,7 +536,6 @@ async function main() {
     signoff: 'Thanks for your attention.',
     postscript: 'I know it’s a limited resource.',
   };
-  const featured = selectedRepositories(allRepos);
   const numbers = adhdNumbers(profile);
   const assets = {
     'adhd-hero-dark.svg': heroSvg(profile, 'dark', options),
@@ -622,7 +571,7 @@ async function main() {
   );
   await fs.writeFile(
     path.join(__dirname, 'README.md'),
-    renderReadme(profile, featured, numbers, cp, showCp),
+    renderReadme(profile, numbers, cp, showCp),
     'utf8'
   );
   console.log(
