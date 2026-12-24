@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center"><b>Final Year Computer Engineering student at BVM, Anand, Gujarat, India. Research Intern (Machine Learning) at Space Application Centre , ISRO.</b></p>
+<p align="center"><b>Computer Engineering student at BVM, Anand, Gujarat, India. Research Intern (Machine Learning) at SAC, ISRO, from December 2026.</b></p>
 <p align="center">
 <a href="https://www.linkedin.com/in/rudra-chauhan-cr7/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-badge-dark.svg"><img alt="LinkedIn" height="28" src="./assets/linkedin-badge-light.svg"></picture></a>
 &nbsp;
@@ -34,7 +34,7 @@ Outside projects I do competitive programming. I am a two-time ICPC Asia Regiona
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 97 contributions on 30 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 9 days, 0 stars, 0 followers, 2 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 6%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 98 contributions on 30 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 9 days, 0 stars, 0 followers, 2 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 6%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
@@ -60,7 +60,7 @@ Outside projects I do competitive programming. I am a two-time ICPC Asia Regiona
 </picture>
 </p>
 
-<p align="center"><sub><a href="https://codeforces.com/profile/rudrachauhan007">Codeforces</a> · <a href="https://leetcode.com/u/rudrachauhan007/">LeetCode</a></p>
+<p align="center"><sub><a href="https://codeforces.com/profile/rudrachauhan007">Codeforces</a> · <a href="https://leetcode.com/u/rudrachauhan007/">LeetCode</a> · the Codeforces streak counts consecutive days with at least one submission.</sub></p>
 
 #### Certifications and achievements
 
