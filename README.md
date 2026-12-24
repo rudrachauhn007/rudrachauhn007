@@ -6,7 +6,7 @@
 </p>
 
 <p align="center"><i>Turning ideas into intelligent solutions and making something great through Computer Vision, RAG pipelines, Deep Learning, and scalable web applications.</i></p>
-<p align="center"><b>Computer Engineering student at BVM, Anand, Gujarat, India. Research Intern (Machine Learning) at SAC, ISRO, from December 2026.</b></p>
+<p align="center"><b>Final Year Computer Engineering student at BVM, Anand, Gujarat, India. Research Intern (Machine Learning) at Space Applications Centre (ISRO).</b></p>
 <p align="center">
 <a href="https://www.linkedin.com/in/rudra-chauhan-cr7/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-badge-dark.svg"><img alt="LinkedIn" height="28" src="./assets/linkedin-badge-light.svg"></picture></a>
 &nbsp;
@@ -35,7 +35,7 @@ Outside projects I do competitive programming. I am a two-time ICPC Asia Regiona
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 100 contributions on 30 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 9 days, 0 stars, 0 followers, 2 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 6%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 101 contributions on 30 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 9 days, 0 stars, 0 followers, 2 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 6%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
@@ -43,7 +43,7 @@ Outside projects I do competitive programming. I am a two-time ICPC Asia Regiona
 <summary><sub>Reading the signal</sub></summary>
 
 - **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 2 days and logged 17 contributions.
-- **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Fri).
+- **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Thu).
 - **Counters:** longest streak, contributions in the last 12 months, active days, stars, followers, and years on GitHub.
 - **Dopamine by source:** language share by bytes across public, non-fork repositories.
 - **The opening shot:** autofocus hunts through the noise, then locks on. The out-of-focus lights behind it are the last 12 months, one per month; bigger and brighter means busier.
@@ -61,7 +61,7 @@ Outside projects I do competitive programming. I am a two-time ICPC Asia Regiona
 </picture>
 </p>
 
-<p align="center"><sub><a href="https://codeforces.com/profile/rudrachauhan007">Codeforces</a> · <a href="https://leetcode.com/u/rudrachauhan007/">LeetCode</a> · the Codeforces streak counts consecutive days with at least one submission.</sub></p>
+<p align="center"><sub><a href="https://codeforces.com/profile/rudrachauhan007">Codeforces</a> · <a href="https://leetcode.com/u/rudrachauhan007/">LeetCode</a></sub></p>
 
 #### Certifications and achievements
 
@@ -75,17 +75,6 @@ Outside projects I do competitive programming. I am a two-time ICPC Asia Regiona
 <picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/cert-07-dark.svg">  <img alt="SSIP Ideathon 2023. 2023. Winner." src="./assets/cert-07-light.svg" width="100%"></picture>
 <picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/cert-08-dark.svg">  <img alt="CodeChef contest. Global rank 399 out of 22,558 participants. Rank 399." src="./assets/cert-08-light.svg" width="100%"></picture>
 </p>
-
-#### Open tabs
-
-- `TAB 01` **[RAG-PIPELINE-ADITYA-BIRLA](https://github.com/rudrachauhn007/RAG-PIPELINE-ADITYA-BIRLA)** · Multimodal domain-specific AI research assistant: RAG pipeline with hybrid retrieval over research papers.<br>
-  <sub>Python · ★ 0</sub>
-- `TAB 02` **[body\_tracking](https://github.com/rudrachauhn007/body_tracking)** · Real-time browser body angle tracker using MediaPipe Pose Landmarker.<br>
-  <sub>TypeScript · ★ 0</sub>
-- `TAB 03` **[MY\_PORTFOLIO](https://github.com/rudrachauhn007/MY_PORTFOLIO)** · Personal portfolio website.<br>
-  <sub>TypeScript · ★ 0</sub>
-- `TAB 04` **Team OS** · Role-based operations platform built for an EdTech company; not listed on my public GitHub.<br>
-  <sub>React · TypeScript · Node.js · ★ 0</sub>
 
 <p align="center">
 <picture>
