@@ -14,7 +14,7 @@
 
 #### About
 
-I am a B.Tech student in Computer Engineering at BVM, Anand (CGPA 8.97), and I spend most of my time on Competetive programming,machine learning, computer vision and full-stack products. Currently I am a machine learning research intern at the Space Applications Centre, ISRO.
+I am a B.Tech student in Computer Engineering at BVM, Anand (CGPA 8.97), and I spend most of my time on machine learning, computer vision and full-stack products. From December 2026 I am a machine learning research intern at the Space Applications Centre, ISRO.
 
 Earlier internships turned into things people use. At Ural Federal University I built a nuclear waste classifier and the frontend of a Digital Twin. At Invisible Fiction I built a physiotherapy tracker that is now part of their product. At AMUL I built an intern management platform that the IT department adopted.
 
@@ -34,7 +34,7 @@ Outside projects I do competitive programming. I am a two-time ICPC Asia Regiona
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 98 contributions on 30 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 9 days, 0 stars, 0 followers, 2 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 6%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 99 contributions on 30 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 9 days, 0 stars, 0 followers, 2 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 6%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
