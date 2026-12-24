@@ -14,7 +14,7 @@
 
 #### About
 
-I am a B.Tech student in Computer Engineering at BVM, Anand (CGPA 8.97), and I spend most of my time on machine learning, computer vision and full-stack products. From December 2026 I am a machine learning research intern at the Space Applications Centre, ISRO.
+I am a B.Tech student in Computer Engineering at BVM, Anand (CGPA 8.97), and I spend most of my time on Competetive programming,machine learning, computer vision and full-stack products. Currently I am a machine learning research intern at the Space Applications Centre, ISRO.
 
 Earlier internships turned into things people use. At Ural Federal University I built a nuclear waste classifier and the frontend of a Digital Twin. At Invisible Fiction I built a physiotherapy tracker that is now part of their product. At AMUL I built an intern management platform that the IT department adopted.
 
