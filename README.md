@@ -1,10 +1,11 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Rudra Chauhan: Machine learning &amp; full-stack engineer. I build computer vision systems, RAG pipelines and web apps that ship to real users. A cinematic camera monitor locks focus on the name; the sticky note reads “what if I add RAG to this?”" src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Rudra Chauhan: Competitive Programmer, AI/ML Enthusiast &amp; Full-Stack Engineer. Turning ideas into intelligent solutions and making something great through Computer Vision, RAG pipelines, Deep Learning, and scalable web applications." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
+<p align="center"><i>Turning ideas into intelligent solutions and making something great through Computer Vision, RAG pipelines, Deep Learning, and scalable web applications.</i></p>
 <p align="center"><b>Computer Engineering student at BVM, Anand, Gujarat, India. Research Intern (Machine Learning) at SAC, ISRO, from December 2026.</b></p>
 <p align="center">
 <a href="https://www.linkedin.com/in/rudra-chauhan-cr7/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-badge-dark.svg"><img alt="LinkedIn" height="28" src="./assets/linkedin-badge-light.svg"></picture></a>
@@ -14,7 +15,7 @@
 
 #### About
 
-I am a B.Tech student in Computer Engineering at BVM, Anand (CGPA 8.97), and I spend most of my time on machine learning, computer vision and full-stack products. From December 2026 I am a machine learning research intern at the Space Applications Centre, ISRO.
+I am a B.Tech student in Computer Engineering at BVM, Anand (CGPA 8.97), and I spend most of my time on competitive programming, machine learning, computer vision and full-stack products. Currently I am a machine learning research intern at the Space Applications Centre, ISRO.
 
 Earlier internships turned into things people use. At Ural Federal University I built a nuclear waste classifier and the frontend of a Digital Twin. At Invisible Fiction I built a physiotherapy tracker that is now part of their product. At AMUL I built an intern management platform that the IT department adopted.
 
@@ -34,7 +35,7 @@ Outside projects I do competitive programming. I am a two-time ICPC Asia Regiona
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 99 contributions on 30 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 9 days, 0 stars, 0 followers, 2 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 6%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 100 contributions on 30 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 9 days, 0 stars, 0 followers, 2 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 6%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
