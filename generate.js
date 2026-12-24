@@ -266,7 +266,7 @@ function renderReadme(profile, featured, numbers) {
       `${DISPLAY_NAME}: ${HEADLINE} A cinematic camera monitor locks focus on the name; the sticky note reads “what if I add RAG to this?”`
     ),
     '',
-    '<p align="center"><b>Computer Engineering student at BVM, Anand, Gujarat, India. Research Intern (Machine Learning) at SAC, ISRO, from December 2026.</b></p>',
+    '<p align="center"><b>Final Year Computer Engineering student at BVM, Anand, Gujarat, India. Research Intern (Machine Learning) at  Space Applications Centre(ISRO).</b></p>',
     '<p align="center">',
     [
       PORTFOLIO_URL && badgeLink('Portfolio', PORTFOLIO_URL, 'portfolio-badge'),
