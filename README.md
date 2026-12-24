@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Rudra Chauhan: Competitive Programmer, AI/ML Enthusiast &amp; Full-Stack Engineer. Turning ideas into intelligent solutions and making something great through Computer Vision, RAG pipelines, Deep Learning, and scalable web applications." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Rudra Chauhan: Avid Learner, Competitive Programmer, AI/ML Enthusiast &amp; Full-Stack Engineer. Turning ideas into intelligent solutions and making something great through Computer Vision, RAG pipelines, Deep Learning, and scalable web applications." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
