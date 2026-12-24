@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-label="Signal: a browser window with too many tabs open. The last 365 days as a seismograph: 91 contributions on 29 active days, with 1 hyperfocus episodes marked (the biggest: 2 days, 17 contributions). Longest streak 9 days, 0 stars, 0 followers, 2 years on GitHub. Busiest weekday: FRI.">
+<style>
+.tabA{animation:fade .5s ease-out both}
+.tab{animation:tab .35s cubic-bezier(0.16, 1, 0.3, 1) both}
+.panelIn{animation:rise .7s cubic-bezier(0.16, 1, 0.3, 1) both}
+.sweep{transform-box:fill-box;transform-origin:left center;animation:grow 3.2s linear 0.5s both}
+.ph{animation:ph 3.2s linear 0.5s both}
+.epi{animation:pop .5s cubic-bezier(0.34, 1.56, 0.64, 1) both;transform-box:fill-box;transform-origin:center bottom}
+.hh{transform-origin:1000px 236px;animation:hh 2.8s cubic-bezier(0.16, 1, 0.3, 1) .6s both}
+.mh{transform-origin:1000px 236px;animation:mh 2.8s cubic-bezier(0.16, 1, 0.3, 1) .6s both}
+.wd{transform-box:fill-box;transform-origin:center bottom;animation:growY .6s cubic-bezier(0.16, 1, 0.3, 1) both}
+.cellIn{animation:rise .6s cubic-bezier(0.16, 1, 0.3, 1) both}
+.roll{animation:roll 2.4s cubic-bezier(0.16, 1, 0.3, 1) both}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow 1.1s cubic-bezier(0.16, 1, 0.3, 1) both}
+.toast{animation:slide .8s cubic-bezier(0.16, 1, 0.3, 1) 3.9s both}
+.live{animation:live 1.6s ease-in-out infinite}
+@keyframes fade{from{opacity:0}}
+@keyframes tab{from{opacity:0;transform:translateX(-18px)}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes growY{from{transform:scaleY(0)}}
+@keyframes ph{from{transform:translateX(-732px)}}
+@keyframes pop{from{opacity:0;transform:scale(.5)}}
+@keyframes hh{from{transform:rotate(-1088deg)}}
+@keyframes mh{from{transform:rotate(-2146deg)}}
+@keyframes roll{from{transform:translateY(0)}}
+@keyframes slide{from{opacity:0;transform:translateX(300px)}}
+@keyframes live{50%{opacity:.25}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs>
+  <clipPath id="win"><rect width="1200" height="660" rx="14"/></clipPath>
+  <clipPath id="plotClip"><rect x="52" y="158" width="732" height="176"/></clipPath>
+  <clipPath id="sweepClip"><rect class="sweep" x="50" y="154" width="736" height="184"/></clipPath>
+  <path id="ring" d="M1000 179a57 57 0 1 1 0 114a57 57 0 1 1 0 -114"/>
+  <radialGradient id="bezel" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#c8bfb4"/><stop offset="1" stop-color="#e3dace"/></radialGradient>
+  <linearGradient id="wheelShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".7"/><stop offset=".3" stop-color="#000" stop-opacity="0"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></linearGradient>
+  <g id="dstrip" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" text-anchor="middle"><text y="0">0</text><text y="34">1</text><text y="68">2</text><text y="102">3</text><text y="136">4</text><text y="170">5</text><text y="204">6</text><text y="238">7</text><text y="272">8</text><text y="306">9</text><text y="340">0</text><text y="374">1</text><text y="408">2</text><text y="442">3</text><text y="476">4</text><text y="510">5</text><text y="544">6</text><text y="578">7</text><text y="612">8</text><text y="646">9</text><text y="680">0</text><text y="714">1</text><text y="748">2</text><text y="782">3</text><text y="816">4</text><text y="850">5</text><text y="884">6</text><text y="918">7</text><text y="952">8</text><text y="986">9</text></g>
+  <clipPath id="od0"><rect x="52" y="456" width="22" height="34" rx="4"/></clipPath><clipPath id="od1"><rect x="244" y="456" width="22" height="34" rx="4"/><rect x="269" y="456" width="22" height="34" rx="4"/></clipPath><clipPath id="od2"><rect x="436" y="456" width="22" height="34" rx="4"/><rect x="461" y="456" width="22" height="34" rx="4"/></clipPath><clipPath id="od3"><rect x="52" y="552" width="22" height="34" rx="4"/></clipPath><clipPath id="od4"><rect x="244" y="552" width="22" height="34" rx="4"/></clipPath><clipPath id="od5"><rect x="436" y="552" width="22" height="34" rx="4"/></clipPath>
+  <pattern id="grain" width="160" height="160" patternUnits="userSpaceOnUse"><path d="M128 153h1v1h-1zM18 117h1v1h-1zM17 97h1v1h-1zM64 87h1v1h-1zM87 87h1v1h-1zM128 66h1v1h-1zM127 10h1v1h-1zM0 32h1v1h-1zM66 156h1v1h-1zM44 91h1v1h-1zM28 102h1v1h-1zM45 102h1v1h-1zM141 42h1v1h-1zM138 48h1v1h-1zM95 143h1v1h-1zM23 74h1v1h-1zM60 124h1v1h-1zM101 136h1v1h-1zM39 112h1v1h-1zM93 141h1v1h-1zM148 62h1v1h-1zM97 61h1v1h-1zM136 59h1v1h-1zM122 75h1v1h-1zM89 101h1v1h-1zM87 150h1v1h-1zM48 131h1v1h-1zM124 126h1v1h-1zM150 106h1v1h-1zM15 20h1v1h-1zM103 41h1v1h-1zM36 29h1v1h-1zM86 69h1v1h-1zM3 100h1v1h-1zM33 87h1v1h-1zM110 50h1v1h-1zM54 109h1v1h-1zM90 4h1v1h-1zM93 31h1v1h-1zM159 59h1v1h-1zM36 54h1v1h-1zM71 33h1v1h-1zM33 3h1v1h-1zM104 145h1v1h-1zM85 23h1v1h-1zM12 37h1v1h-1zM56 128h1v1h-1zM85 79h1v1h-1zM142 102h1v1h-1zM102 44h1v1h-1zM53 16h1v1h-1zM137 86h1v1h-1zM64 39h1v1h-1zM63 21h1v1h-1zM148 29h1v1h-1zM41 102h1v1h-1zM108 34h1v1h-1zM57 50h1v1h-1zM145 157h1v1h-1zM31 2h1v1h-1zM88 18h1v1h-1zM13 19h1v1h-1zM3 137h1v1h-1zM83 60h1v1h-1zM93 82h1v1h-1zM39 147h1v1h-1zM99 109h1v1h-1zM51 79h1v1h-1zM10 2h1v1h-1zM133 8h1v1h-1zM93 119h1v1h-1zM112 102h1v1h-1zM35 42h1v1h-1zM154 152h1v1h-1zM136 139h1v1h-1zM129 29h1v1h-1zM16 93h1v1h-1zM98 157h1v1h-1zM92 61h1v1h-1zM122 128h1v1h-1zM45 103h1v1h-1zM20 139h1v1h-1zM67 56h1v1h-1zM72 158h1v1h-1zM87 44h1v1h-1zM84 88h1v1h-1zM59 127h1v1h-1zM29 53h1v1h-1zM88 119h1v1h-1zM136 142h1v1h-1zM37 36h1v1h-1zM7 34h1v1h-1zM151 83h1v1h-1zM131 120h1v1h-1zM111 79h1v1h-1zM41 124h1v1h-1zM159 66h1v1h-1zM3 73h1v1h-1zM75 140h1v1h-1zM76 74h1v1h-1zM141 68h1v1h-1zM24 133h1v1h-1zM29 131h1v1h-1zM50 35h1v1h-1zM138 113h1v1h-1zM120 40h1v1h-1zM125 139h1v1h-1zM142 80h1v1h-1zM93 152h1v1h-1zM79 18h1v1h-1zM144 92h1v1h-1zM12 85h1v1h-1zM39 138h1v1h-1zM77 35h1v1h-1zM109 117h1v1h-1zM137 59h1v1h-1zM38 17h1v1h-1zM54 37h1v1h-1zM74 111h1v1h-1zM29 125h1v1h-1zM78 2h1v1h-1zM157 71h1v1h-1zM34 131h1v1h-1zM139 27h1v1h-1zM0 22h1v1h-1zM142 157h1v1h-1zM103 93h1v1h-1zM83 44h1v1h-1zM26 108h1v1h-1zM44 110h1v1h-1zM118 38h1v1h-1zM59 115h1v1h-1zM115 91h1v1h-1zM71 100h1v1h-1zM103 67h1v1h-1zM14 51h1v1h-1zM1 76h1v1h-1zM143 111h1v1h-1zM43 53h1v1h-1zM159 20h1v1h-1zM24 123h1v1h-1zM145 9h1v1h-1zM28 3h1v1h-1zM48 55h1v1h-1zM115 3h1v1h-1zM20 149h1v1h-1zM100 115h1v1h-1zM8 60h1v1h-1zM122 132h1v1h-1zM3 35h1v1h-1zM17 103h1v1h-1zM18 144h1v1h-1zM99 74h1v1h-1zM49 108h1v1h-1zM108 50h1v1h-1zM153 28h1v1h-1zM63 33h1v1h-1zM56 92h1v1h-1zM38 115h1v1h-1zM121 67h1v1h-1zM5 48h1v1h-1zM66 155h1v1h-1zM117 150h1v1h-1zM26 115h1v1h-1zM96 145h1v1h-1zM25 147h1v1h-1zM157 1h1v1h-1zM131 159h1v1h-1zM9 89h1v1h-1zM133 101h1v1h-1zM79 157h1v1h-1zM17 93h1v1h-1zM41 103h1v1h-1zM93 53h1v1h-1zM55 17h1v1h-1zM127 16h1v1h-1zM48 35h1v1h-1zM116 115h1v1h-1zM65 106h1v1h-1zM126 117h1v1h-1zM126 42h1v1h-1zM154 103h1v1h-1zM155 145h1v1h-1zM60 119h1v1h-1zM89 44h1v1h-1zM110 64h1v1h-1zM68 19h1v1h-1zM126 57h1v1h-1zM140 86h1v1h-1zM5 144h1v1h-1zM158 140h1v1h-1zM43 46h1v1h-1zM142 20h1v1h-1zM151 151h1v1h-1zM157 135h1v1h-1zM38 19h1v1h-1zM47 32h1v1h-1zM84 137h1v1h-1zM97 105h1v1h-1zM117 83h1v1h-1zM126 28h1v1h-1zM24 15h1v1h-1zM54 57h1v1h-1zM29 103h1v1h-1zM53 106h1v1h-1zM78 143h1v1h-1zM130 85h1v1h-1zM149 94h1v1h-1zM47 48h1v1h-1zM117 15h1v1h-1zM13 110h1v1h-1zM104 79h1v1h-1zM69 152h1v1h-1zM36 86h1v1h-1zM113 59h1v1h-1zM33 44h1v1h-1zM108 91h1v1h-1zM33 111h1v1h-1zM78 121h1v1h-1zM115 155h1v1h-1zM136 10h1v1h-1zM15 6h1v1h-1zM16 60h1v1h-1zM32 148h1v1h-1zM155 98h1v1h-1zM141 149h1v1h-1zM30 90h1v1h-1zM88 64h1v1h-1zM28 66h1v1h-1zM38 9h1v1h-1zM154 47h1v1h-1zM17 101h1v1h-1zM98 37h1v1h-1zM70 87h1v1h-1zM90 139h1v1h-1zM102 80h1v1h-1zM107 93h1v1h-1zM89 6h1v1h-1zM139 145h1v1h-1zM121 143h1v1h-1zM28 82h1v1h-1zM138 70h1v1h-1zM29 2h1v1h-1zM85 25h1v1h-1zM137 52h1v1h-1zM52 53h1v1h-1zM1 112h1v1h-1zM49 59h1v1h-1zM28 156h1v1h-1zM42 127h1v1h-1zM7 58h1v1h-1zM46 145h1v1h-1zM96 12h1v1h-1zM128 96h1v1h-1zM149 77h1v1h-1zM106 122h1v1h-1zM93 43h1v1h-1zM143 158h1v1h-1zM67 8h1v1h-1zM59 107h1v1h-1zM21 76h1v1h-1zM158 130h1v1h-1zM86 118h1v1h-1zM112 29h1v1h-1zM71 37h1v1h-1zM38 158h1v1h-1zM38 151h1v1h-1zM135 41h1v1h-1zM119 144h1v1h-1zM114 66h1v1h-1zM143 0h1v1h-1zM81 18h1v1h-1zM145 112h1v1h-1zM136 118h1v1h-1zM110 135h1v1h-1zM98 107h1v1h-1zM133 12h1v1h-1zM93 146h1v1h-1zM36 107h1v1h-1zM137 69h1v1h-1z" fill="#000000" opacity="0.7"/><path d="M132 44h1v1h-1zM93 140h1v1h-1zM29 43h1v1h-1zM92 55h1v1h-1zM76 13h1v1h-1zM21 122h1v1h-1zM143 97h1v1h-1zM118 42h1v1h-1zM27 30h1v1h-1zM143 144h1v1h-1zM112 13h1v1h-1zM60 52h1v1h-1zM149 24h1v1h-1zM90 78h1v1h-1zM34 149h1v1h-1zM35 10h1v1h-1zM97 7h1v1h-1zM29 135h1v1h-1zM86 59h1v1h-1zM76 12h1v1h-1zM159 20h1v1h-1zM99 132h1v1h-1zM31 59h1v1h-1zM71 110h1v1h-1zM146 14h1v1h-1zM10 14h1v1h-1zM73 97h1v1h-1zM100 63h1v1h-1zM117 16h1v1h-1zM85 84h1v1h-1zM103 14h1v1h-1zM139 95h1v1h-1zM36 80h1v1h-1zM40 109h1v1h-1zM146 126h1v1h-1zM127 134h1v1h-1zM142 115h1v1h-1zM15 32h1v1h-1zM134 151h1v1h-1zM78 103h1v1h-1zM24 32h1v1h-1zM89 57h1v1h-1zM47 100h1v1h-1zM93 0h1v1h-1zM95 109h1v1h-1zM32 76h1v1h-1zM131 38h1v1h-1zM9 9h1v1h-1zM92 54h1v1h-1zM9 102h1v1h-1zM72 107h1v1h-1zM73 143h1v1h-1zM91 138h1v1h-1zM137 109h1v1h-1zM120 131h1v1h-1zM62 25h1v1h-1zM129 117h1v1h-1zM139 81h1v1h-1zM137 106h1v1h-1zM65 78h1v1h-1zM127 98h1v1h-1zM125 149h1v1h-1zM39 114h1v1h-1zM104 150h1v1h-1zM152 148h1v1h-1zM74 55h1v1h-1zM111 21h1v1h-1zM2 71h1v1h-1zM13 99h1v1h-1zM37 37h1v1h-1zM116 103h1v1h-1zM94 14h1v1h-1zM34 74h1v1h-1zM128 100h1v1h-1zM137 145h1v1h-1zM31 86h1v1h-1zM60 100h1v1h-1zM5 18h1v1h-1zM76 152h1v1h-1zM99 100h1v1h-1zM127 78h1v1h-1zM0 107h1v1h-1zM21 128h1v1h-1zM67 147h1v1h-1zM19 99h1v1h-1zM101 159h1v1h-1zM84 71h1v1h-1zM141 120h1v1h-1zM10 95h1v1h-1zM5 31h1v1h-1zM127 16h1v1h-1zM66 76h1v1h-1zM76 114h1v1h-1zM93 49h1v1h-1zM73 130h1v1h-1zM71 18h1v1h-1zM155 50h1v1h-1zM48 63h1v1h-1zM5 85h1v1h-1zM138 48h1v1h-1zM44 13h1v1h-1zM38 18h1v1h-1zM49 116h1v1h-1zM58 121h1v1h-1zM26 67h1v1h-1zM105 140h1v1h-1zM39 115h1v1h-1zM16 155h1v1h-1zM25 104h1v1h-1zM73 113h1v1h-1zM144 119h1v1h-1zM45 110h1v1h-1zM5 3h1v1h-1zM100 82h1v1h-1zM144 85h1v1h-1zM13 11h1v1h-1zM157 107h1v1h-1zM77 158h1v1h-1zM10 14h1v1h-1zM73 130h1v1h-1zM90 99h1v1h-1zM46 71h1v1h-1zM28 131h1v1h-1zM72 98h1v1h-1zM67 106h1v1h-1zM157 63h1v1h-1zM48 20h1v1h-1zM76 90h1v1h-1zM130 115h1v1h-1zM40 97h1v1h-1zM15 16h1v1h-1zM134 41h1v1h-1zM118 127h1v1h-1zM134 81h1v1h-1zM2 23h1v1h-1zM85 29h1v1h-1zM82 27h1v1h-1zM93 7h1v1h-1zM36 32h1v1h-1zM152 123h1v1h-1z" fill="#000000"/></pattern>
+</defs>
+<g clip-path="url(#win)">
+  <rect width="1200" height="660" fill="#e5ddd3"/>
+  <g fill="none"><circle cx="24" cy="25" r="6" fill="#ff5f57"/><circle cx="44" cy="25" r="6" fill="#febc2e"/><circle cx="64" cy="25" r="6" fill="#28c840"/></g>
+  <path class="tabA" d="M76 44Q84 44 84 36V14Q84 6 92 6H308Q316 6 316 14V36Q316 44 324 44Z" fill="#fffaf2"/>
+<g class="tabA"><circle cx="102" cy="25" r="7" fill="#a96660"/><path d="M98.5 25h7M102 21.5v7" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="116" y="29.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="12.5" fill="#2b2521">rudrachauhn007 · signal</text>
+<path d="M294 21l8 8M302 21l-8 8" stroke="#6d6259" stroke-width="1.4" stroke-linecap="round"/></g><g class="tab" style="animation-delay:0.15s">
+
+<circle cx="339.2" cy="25" r="7" fill="#3572a5"/><text x="339.2" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">R</text>
+
+</g><g class="tab" style="animation-delay:0.22s">
+<path d="M362.4 16v18" stroke="#c9bcae"/>
+<circle cx="385.6" cy="25" r="7" fill="#9aa18e"/><text x="385.6" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">I</text>
+
+</g><g class="tab" style="animation-delay:0.29s">
+<path d="M408.8 16v18" stroke="#c9bcae"/>
+<circle cx="432" cy="25" r="7" fill="#e7c7a7"/><text x="432" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">V</text>
+
+</g><g class="tab" style="animation-delay:0.36s">
+<path d="M455.2 16v18" stroke="#c9bcae"/>
+<circle cx="478.4" cy="25" r="7" fill="hsl(333 62% 58%)"/><text x="478.4" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">R</text>
+
+</g><g class="tab" style="animation-delay:0.43s">
+<path d="M501.6 16v18" stroke="#c9bcae"/>
+<circle cx="524.8" cy="25" r="7" fill="#b08d86"/><text x="524.8" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">H</text>
+
+</g><g class="tab" style="animation-delay:0.50s">
+<path d="M548 16v18" stroke="#c9bcae"/>
+<circle cx="571.2" cy="25" r="7" fill="#d4a373"/><text x="571.2" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">S</text>
+
+</g><g class="tab" style="animation-delay:0.57s">
+<path d="M594.4 16v18" stroke="#c9bcae"/>
+<circle cx="617.6" cy="25" r="7" fill="#f34b7d"/><text x="617.6" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">C</text>
+
+</g><g class="tab" style="animation-delay:0.64s">
+<path d="M640.8 16v18" stroke="#c9bcae"/>
+<circle cx="664" cy="25" r="7" fill="#a1a18c"/><text x="664" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">L</text>
+
+</g><g class="tab" style="animation-delay:0.71s">
+<path d="M687.2 16v18" stroke="#c9bcae"/>
+<circle cx="710.4" cy="25" r="7" fill="#d3b98b"/><text x="710.4" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">5</text>
+
+</g><g class="tab" style="animation-delay:0.78s">
+<path d="M733.6 16v18" stroke="#c9bcae"/>
+<circle cx="756.8" cy="25" r="7" fill="#3178c6"/><text x="756.8" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">B</text>
+
+</g><g class="tab" style="animation-delay:0.85s">
+<path d="M780 16v18" stroke="#c9bcae"/>
+<circle cx="803.2" cy="25" r="7" fill="#b7a99a"/><text x="803.2" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">F</text>
+
+</g><g class="tab" style="animation-delay:0.92s">
+<path d="M826.4 16v18" stroke="#c9bcae"/>
+<circle cx="849.6" cy="25" r="7" fill="#c97973"/><text x="849.6" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">L</text>
+
+</g><g class="tab" style="animation-delay:0.99s">
+<path d="M872.8 16v18" stroke="#c9bcae"/>
+<circle cx="896" cy="25" r="7" fill="#3178c6"/><text x="896" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">M</text>
+
+</g><g class="tab" style="animation-delay:1.06s">
+<path d="M919.2 16v18" stroke="#c9bcae"/>
+<circle cx="942.4" cy="25" r="7" fill="#d98984"/><text x="942.4" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">S</text>
+
+</g><g class="tab" style="animation-delay:1.13s">
+<path d="M965.6 16v18" stroke="#c9bcae"/>
+<circle cx="988.8" cy="25" r="7" fill="#8e8176"/><text x="988.8" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">M</text>
+
+</g><g class="tab" style="animation-delay:1.20s">
+<path d="M1012 16v18" stroke="#c9bcae"/>
+<circle cx="1035.2" cy="25" r="7" fill="#e34c26"/><text x="1035.2" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">B</text>
+
+</g><g class="tab" style="animation-delay:1.27s">
+<path d="M1058.4 16v18" stroke="#c9bcae"/>
+<circle cx="1081.6" cy="25" r="7" fill="#a8979b"/><text x="1081.6" y="28.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">H</text>
+
+</g><g class="tab" style="animation-delay:1.39s"><path d="M1122 19v12M1116 25h12" stroke="#6d6259" stroke-width="1.6" stroke-linecap="round"/></g>
+  <rect y="44" width="1200" height="46" fill="#fffaf2"/>
+<g fill="none" stroke="#6d6259" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M30 67h12M30 67l5-5M30 67l5 5"/>
+  <path d="M72 67h-12M72 67l-5-5M72 67l-5 5" opacity=".45"/>
+  <path d="M108 61.5a6.5 6.5 0 1 0 2 4.7M108 58v4h-4"/>
+</g>
+<rect x="132" y="51" width="972" height="32" rx="16" fill="#f4ede3"/>
+<g transform="translate(150 67)" fill="none" stroke="#6d6259" stroke-width="1.5" stroke-linecap="round"><path d="M-4 -3h8M-4 3h8"/><circle cx="-1.5" cy="-3" r="2" fill="#f4ede3"/><circle cx="2" cy="3" r="2" fill="#f4ede3"/></g>
+<text x="170" y="71.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="13.5" fill="#6d6259">brain://<tspan fill="#2b2521">rudrachauhn007</tspan>/attention</text>
+<path d="M1080 61l1.9 3.9 4.3.6-3.1 3 .7 4.2-3.8-2-3.8 2 .7-4.2-3.1-3 4.3-.6z" fill="none" stroke="#6d6259" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="1136" cy="67" r="12" fill="#a96660"/><text x="1136" y="71.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#fff">R</text>
+<g fill="#6d6259"><circle cx="1172" cy="61" r="1.7"/><circle cx="1172" cy="67" r="1.7"/><circle cx="1172" cy="73" r="1.7"/></g>
+  <rect y="90" width="1200" height="570" fill="#faf6ef"/>
+  <path d="M0 90.5H1200" stroke="#ded1c1"/>
+
+  <g class="panelIn" style="animation-delay:.25s">
+    <rect x="28" y="112" width="780" height="268" rx="12" fill="#fffdf8" stroke="#ded1c1"/>
+    <text x="52" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1.8" fill="#2b2521"><tspan font-weight="700">SIGNAL</tspan><tspan fill="#6d6259" letter-spacing="1">  ·  last 365 days</tspan></text>
+    <g class="live"><circle cx="634" cy="136" r="4" fill="#c95350"/></g>
+    <text x="644" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.4" fill="#6d6259">LIVE</text>
+    <text x="784" y="140" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.4" fill="#a96660">▮ HYPERFOCUS</text>
+    <rect x="52" y="158" width="732" height="176" fill="#fcf8f1"/>
+    <path d="M52 158V334M64.2 158V334M76.4 158V334M88.6 158V334M100.8 158V334M113 158V334M125.2 158V334M137.4 158V334M149.6 158V334M161.8 158V334M174 158V334M186.2 158V334M198.4 158V334M210.6 158V334M222.8 158V334M235 158V334M247.2 158V334M259.4 158V334M271.6 158V334M283.8 158V334M296 158V334M308.2 158V334M320.4 158V334M332.6 158V334M344.8 158V334M357 158V334M369.2 158V334M381.4 158V334M393.6 158V334M405.8 158V334M418 158V334M430.2 158V334M442.4 158V334M454.6 158V334M466.8 158V334M479 158V334M491.2 158V334M503.4 158V334M515.6 158V334M527.8 158V334M540 158V334M552.2 158V334M564.4 158V334M576.6 158V334M588.8 158V334M601 158V334M613.2 158V334M625.4 158V334M637.6 158V334M649.8 158V334M662 158V334M674.2 158V334M686.4 158V334M698.6 158V334M710.8 158V334M723 158V334M735.2 158V334M747.4 158V334M759.6 158V334M771.8 158V334M784 158V334M52 158H784M52 169H784M52 180H784M52 191H784M52 202H784M52 213H784M52 224H784M52 235H784M52 246H784M52 257H784M52 268H784M52 279H784M52 290H784M52 301H784M52 312H784M52 323H784M52 334H784" stroke="#f1e6dc" stroke-width="1"/>
+    <path d="M52 158V334M113 158V334M174 158V334M235 158V334M296 158V334M357 158V334M418 158V334M479 158V334M540 158V334M601 158V334M662 158V334M723 158V334M784 158V334M52 158H784M52 202H784M52 246H784M52 290H784M52 334H784" stroke="#dfc5b7" stroke-width="1"/>
+    <path d="M52 246H784" stroke="#dfc5b7" stroke-width="1"/>
+    <text x="115.6" y="352" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#6d6259">FEB</text><text x="173" y="352" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#6d6259">MAR</text><text x="236.5" y="352" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#6d6259">APR</text><text x="298.1" y="352" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#6d6259">MAY</text><text x="361.6" y="352" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#6d6259">JUN</text><text x="423.1" y="352" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#6d6259">JUL</text><text x="486.7" y="352" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#6d6259">AUG</text><text x="550.3" y="352" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#6d6259">SEP</text><text x="611.8" y="352" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#6d6259">OCT</text><text x="675.3" y="352" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#6d6259">NOV</text><text x="736.8" y="352" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#6d6259">DEC</text>
+  </g>
+  <g clip-path="url(#plotClip)">
+    <rect class="epi" style="animation-delay:1.78s" x="336.1" y="158" width="8" height="176" fill="#a96660" opacity=".12"/>
+    <g clip-path="url(#sweepClip)">
+      <path d="M52 245.3L54.1 268.4L56.1 223.6L58.2 284.3L60.2 232.5L62.3 268.4L64.3 223.6L66.4 268.4L68.4 193L70.5 284.3L72.5 244.3L74.6 247.9L76.6 244L78.7 247.7L80.7 245.2L82.8 246.9L84.8 244.3L86.9 247.5L88.9 223.6L91 247L93 244.9L95.1 246.9L97.1 245.3L99.2 247.6L101.2 243.9L103.3 247.2L105.3 245.3L107.4 247.9L109.4 243.9L111.5 247.1L113.5 244.6L115.6 247.1L117.6 244.8L119.7 247.6L121.7 243.6L123.8 247.6L125.8 244.3L127.9 247.6L129.9 245.3L132 247.9L134 244.7L136.1 248L138.1 244.4L140.2 248.2L142.2 245.4L144.3 247.2L146.3 245.1L148.4 247.9L150.4 243.9L152.5 247.9L154.5 244.6L156.6 247.1L158.6 223.6L160.7 276.5L162.7 243.7L164.8 247.4L166.8 223.6L168.9 276.5L170.9 245.1L173 248.3L175 244.7L177.1 247.8L179.1 244.8L181.2 247.3L183.2 245.3L185.3 247.4L187.3 244L189.4 247.9L191.4 244.6L193.5 246.9L195.5 244.2L197.6 247.1L199.6 244.6L201.7 247.3L203.7 244.1L205.8 247.8L207.8 245L209.9 247.4L211.9 244.2L214 247.9L216 244.9L218.1 247.5L220.1 244.6L222.2 247.5L224.2 244.9L226.3 248.2L228.3 244.8L230.4 248.1L232.4 245.4L234.5 248.4L236.5 244.4L238.6 246.9L240.6 244.1L242.7 247.8L244.7 244.5L246.8 246.6L248.8 244.6L250.9 248.3L252.9 244.7L255 246.8L257 244.6L259.1 247.9L261.1 244.6L263.2 247.8L265.2 245.1L267.3 247.1L269.3 245.3L271.4 247.2L273.4 243.7L275.5 247L277.5 244.1L279.6 247.5L281.6 244.6L283.7 247.3L285.7 243.8L287.8 246.8L289.8 245.3L291.9 247.4L293.9 244.5L296 247.5L298.1 244L300.1 248.3L302.2 245.1L304.2 284.3L306.3 244.1L308.3 247.8L310.4 244.5L312.4 248.1L314.5 244.2L316.5 247L318.6 244.3L320.6 259.5L322.7 244.7L324.7 284.3L326.8 207.7L328.8 284.3L330.9 244.4L332.9 247.7L335 207.7L337 268.4L339.1 185.9L341.1 326.5L343.2 223.6L345.2 246.8L347.3 244.8L349.3 248.2L351.4 244L353.4 247.2L355.5 244L357.5 247L359.6 223.6L361.6 268.4L363.7 245.2L365.7 248.1L367.8 243.9L369.8 247L371.9 244L373.9 246.7L376 243.6L378 247.6L380.1 245.1L382.1 246.7L384.2 244.1L386.2 247.8L388.3 243.9L390.3 247L392.4 244.5L394.4 248L396.5 244.7L398.5 246.8L400.6 243.8L402.6 247.3L404.7 244.5L406.7 246.9L408.8 244.3L410.8 246.6L412.9 245.3L414.9 248L417 243.6L419 248.3L421.1 244.9L423.1 248L425.2 245.3L427.2 247.7L429.3 244.7L431.3 248.1L433.4 244.9L435.4 247.6L437.5 244.1L439.5 247.6L441.6 245.1L443.6 247.2L445.7 244.2L447.7 247.5L449.8 245L451.8 246.9L453.9 244L455.9 247.6L458 245.3L460 248.2L462.1 244.4L464.1 247.8L466.2 244.4L468.2 248.3L470.3 244.7L472.3 248L474.4 243.7L476.4 247.3L478.5 244.3L480.5 247.2L482.6 244.2L484.6 247.8L486.7 245.3L488.7 276.5L490.8 245.1L492.8 247.3L494.9 244.7L496.9 247.2L499 244.2L501 247.9L503.1 244.7L505.1 247.5L507.2 243.8L509.2 247L511.3 245.1L513.3 247.2L515.4 244L517.4 246.9L519.5 243.6L521.5 247.3L523.6 245L525.6 246.7L527.7 244.1L529.7 247.1L531.8 243.9L533.8 247L535.9 244L537.9 247.7L540 244.1L542.1 247.2L544.1 244.8L546.2 247.4L548.2 244.7L550.3 248.2L552.3 244.9L554.4 247L556.4 244L558.5 246.9L560.5 244L562.6 246.7L564.6 245.1L566.7 248.1L568.7 244.9L570.8 247.3L572.8 244.6L574.9 247.4L576.9 244.7L579 248.1L581 244.5L583.1 247.6L585.1 245L587.2 247.5L589.2 245.4L591.3 248.2L593.3 244.2L595.4 246.6L597.4 245.1L599.5 248.2L601.5 243.6L603.6 246.9L605.6 243.9L607.7 247.8L609.7 244.5L611.8 247.7L613.8 245.4L615.9 247.7L617.9 244.3L620 247.2L622 243.7L624.1 247.7L626.1 243.6L628.2 247.5L630.2 244L632.3 246.8L634.3 245.2L636.4 246.9L638.4 244.4L640.5 247L642.5 243.6L644.6 246.6L646.6 244.8L648.7 248.2L650.7 243.8L652.8 247.3L654.8 244L656.9 247.3L658.9 244.6L661 247.9L663 244.3L665.1 247.3L667.1 244.2L669.2 248L671.2 244.5L673.3 247.3L675.3 243.8L677.4 247.1L679.4 244.8L681.5 248.2L683.5 245.1L685.6 246.8L687.6 244.5L689.7 247.3L691.7 243.8L693.8 247.3L695.8 245L697.9 247.4L699.9 243.8L702 247.7L704 245.3L706.1 246.8L708.1 245.3L710.2 247.5L712.2 243.9L714.3 247.8L716.3 244.9L718.4 247L720.4 245L722.5 247.5L724.5 243.7L726.6 247.8L728.6 244.2L730.7 247L732.7 244.7L734.8 246.8L736.8 243.9L738.9 247.6L740.9 244.7L743 248.1L745 244.8L747.1 248L749.1 207.7L751.2 248.4L753.2 244.7L755.3 247.2L757.3 245L759.4 248.1L761.4 245.3L763.5 246.8L765.5 243.6L767.6 247.2L769.6 244L771.7 246.9L773.7 245.4L775.8 247.6L777.8 244.7L779.9 247.3L781.9 244.5L784 259.5" fill="none" stroke="#42332d" stroke-width="4" stroke-opacity=".16" stroke-linejoin="round"/>
+      <path d="M52 245.3L54.1 268.4L56.1 223.6L58.2 284.3L60.2 232.5L62.3 268.4L64.3 223.6L66.4 268.4L68.4 193L70.5 284.3L72.5 244.3L74.6 247.9L76.6 244L78.7 247.7L80.7 245.2L82.8 246.9L84.8 244.3L86.9 247.5L88.9 223.6L91 247L93 244.9L95.1 246.9L97.1 245.3L99.2 247.6L101.2 243.9L103.3 247.2L105.3 245.3L107.4 247.9L109.4 243.9L111.5 247.1L113.5 244.6L115.6 247.1L117.6 244.8L119.7 247.6L121.7 243.6L123.8 247.6L125.8 244.3L127.9 247.6L129.9 245.3L132 247.9L134 244.7L136.1 248L138.1 244.4L140.2 248.2L142.2 245.4L144.3 247.2L146.3 245.1L148.4 247.9L150.4 243.9L152.5 247.9L154.5 244.6L156.6 247.1L158.6 223.6L160.7 276.5L162.7 243.7L164.8 247.4L166.8 223.6L168.9 276.5L170.9 245.1L173 248.3L175 244.7L177.1 247.8L179.1 244.8L181.2 247.3L183.2 245.3L185.3 247.4L187.3 244L189.4 247.9L191.4 244.6L193.5 246.9L195.5 244.2L197.6 247.1L199.6 244.6L201.7 247.3L203.7 244.1L205.8 247.8L207.8 245L209.9 247.4L211.9 244.2L214 247.9L216 244.9L218.1 247.5L220.1 244.6L222.2 247.5L224.2 244.9L226.3 248.2L228.3 244.8L230.4 248.1L232.4 245.4L234.5 248.4L236.5 244.4L238.6 246.9L240.6 244.1L242.7 247.8L244.7 244.5L246.8 246.6L248.8 244.6L250.9 248.3L252.9 244.7L255 246.8L257 244.6L259.1 247.9L261.1 244.6L263.2 247.8L265.2 245.1L267.3 247.1L269.3 245.3L271.4 247.2L273.4 243.7L275.5 247L277.5 244.1L279.6 247.5L281.6 244.6L283.7 247.3L285.7 243.8L287.8 246.8L289.8 245.3L291.9 247.4L293.9 244.5L296 247.5L298.1 244L300.1 248.3L302.2 245.1L304.2 284.3L306.3 244.1L308.3 247.8L310.4 244.5L312.4 248.1L314.5 244.2L316.5 247L318.6 244.3L320.6 259.5L322.7 244.7L324.7 284.3L326.8 207.7L328.8 284.3L330.9 244.4L332.9 247.7L335 207.7L337 268.4L339.1 185.9L341.1 326.5L343.2 223.6L345.2 246.8L347.3 244.8L349.3 248.2L351.4 244L353.4 247.2L355.5 244L357.5 247L359.6 223.6L361.6 268.4L363.7 245.2L365.7 248.1L367.8 243.9L369.8 247L371.9 244L373.9 246.7L376 243.6L378 247.6L380.1 245.1L382.1 246.7L384.2 244.1L386.2 247.8L388.3 243.9L390.3 247L392.4 244.5L394.4 248L396.5 244.7L398.5 246.8L400.6 243.8L402.6 247.3L404.7 244.5L406.7 246.9L408.8 244.3L410.8 246.6L412.9 245.3L414.9 248L417 243.6L419 248.3L421.1 244.9L423.1 248L425.2 245.3L427.2 247.7L429.3 244.7L431.3 248.1L433.4 244.9L435.4 247.6L437.5 244.1L439.5 247.6L441.6 245.1L443.6 247.2L445.7 244.2L447.7 247.5L449.8 245L451.8 246.9L453.9 244L455.9 247.6L458 245.3L460 248.2L462.1 244.4L464.1 247.8L466.2 244.4L468.2 248.3L470.3 244.7L472.3 248L474.4 243.7L476.4 247.3L478.5 244.3L480.5 247.2L482.6 244.2L484.6 247.8L486.7 245.3L488.7 276.5L490.8 245.1L492.8 247.3L494.9 244.7L496.9 247.2L499 244.2L501 247.9L503.1 244.7L505.1 247.5L507.2 243.8L509.2 247L511.3 245.1L513.3 247.2L515.4 244L517.4 246.9L519.5 243.6L521.5 247.3L523.6 245L525.6 246.7L527.7 244.1L529.7 247.1L531.8 243.9L533.8 247L535.9 244L537.9 247.7L540 244.1L542.1 247.2L544.1 244.8L546.2 247.4L548.2 244.7L550.3 248.2L552.3 244.9L554.4 247L556.4 244L558.5 246.9L560.5 244L562.6 246.7L564.6 245.1L566.7 248.1L568.7 244.9L570.8 247.3L572.8 244.6L574.9 247.4L576.9 244.7L579 248.1L581 244.5L583.1 247.6L585.1 245L587.2 247.5L589.2 245.4L591.3 248.2L593.3 244.2L595.4 246.6L597.4 245.1L599.5 248.2L601.5 243.6L603.6 246.9L605.6 243.9L607.7 247.8L609.7 244.5L611.8 247.7L613.8 245.4L615.9 247.7L617.9 244.3L620 247.2L622 243.7L624.1 247.7L626.1 243.6L628.2 247.5L630.2 244L632.3 246.8L634.3 245.2L636.4 246.9L638.4 244.4L640.5 247L642.5 243.6L644.6 246.6L646.6 244.8L648.7 248.2L650.7 243.8L652.8 247.3L654.8 244L656.9 247.3L658.9 244.6L661 247.9L663 244.3L665.1 247.3L667.1 244.2L669.2 248L671.2 244.5L673.3 247.3L675.3 243.8L677.4 247.1L679.4 244.8L681.5 248.2L683.5 245.1L685.6 246.8L687.6 244.5L689.7 247.3L691.7 243.8L693.8 247.3L695.8 245L697.9 247.4L699.9 243.8L702 247.7L704 245.3L706.1 246.8L708.1 245.3L710.2 247.5L712.2 243.9L714.3 247.8L716.3 244.9L718.4 247L720.4 245L722.5 247.5L724.5 243.7L726.6 247.8L728.6 244.2L730.7 247L732.7 244.7L734.8 246.8L736.8 243.9L738.9 247.6L740.9 244.7L743 248.1L745 244.8L747.1 248L749.1 207.7L751.2 248.4L753.2 244.7L755.3 247.2L757.3 245L759.4 248.1L761.4 245.3L763.5 246.8L765.5 243.6L767.6 247.2L769.6 244L771.7 246.9L773.7 245.4L775.8 247.6L777.8 244.7L779.9 247.3L781.9 244.5L784 259.5" fill="none" stroke="#42332d" stroke-width="1.25" stroke-linejoin="round"/>
+    </g>
+    <g class="ph"><path d="M784 158V334" stroke="#a96660" stroke-width="1.5"/><circle cx="784" cy="246" r="3.5" fill="#a96660"/></g>
+  </g>
+  <g class="epi" style="animation-delay:1.78s"><path d="M340.1 184V162" stroke="#a96660" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="290.2" y="166" width="99.8" height="18" rx="9" fill="#fcf8f1" stroke="#a96660"/>
+<text x="297.2" y="178.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#a96660">HF-1  2D · 17</text></g>
+  
+
+  <g class="panelIn" style="animation-delay:.35s">
+    <rect x="828" y="112" width="344" height="268" rx="12" fill="#fffdf8" stroke="#ded1c1"/>
+    <text x="852" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1.8" fill="#2b2521"><tspan font-weight="700">TIME</tspan><tspan fill="#6d6259" letter-spacing="1">  ·  as experienced</tspan></text>
+    <circle cx="1000" cy="236" r="83" fill="url(#bezel)"/>
+    <circle cx="1000" cy="236" r="74" fill="#fffdf8"/>
+    <path d="M1000 236L968 170.4A73 73 0 0 1 1032 170.4Z" fill="#a96660"/>
+    <path d="M1000 171L1000 164M1007.2 167.4L1007.5 164.4M1014.3 168.5L1015 165.6M1021.3 170.4L1022.2 167.5M1028.1 173L1029.3 170.2M1032.5 179.7L1036 173.6M1040.6 180.2L1042.3 177.8M1046.2 184.7L1048.2 182.5M1051.3 189.8L1053.5 187.8M1055.8 195.4L1058.2 193.7M1056.3 203.5L1062.4 200M1063 207.9L1065.8 206.7M1065.6 214.7L1068.5 213.8M1067.5 221.7L1070.4 221M1068.6 228.8L1071.6 228.5M1065 236L1072 236M1068.6 243.2L1071.6 243.5M1067.5 250.3L1070.4 251M1065.6 257.3L1068.5 258.2M1063 264.1L1065.8 265.3M1056.3 268.5L1062.4 272M1055.8 276.6L1058.2 278.3M1051.3 282.2L1053.5 284.2M1046.2 287.3L1048.2 289.5M1040.6 291.8L1042.3 294.2M1032.5 292.3L1036 298.4M1028.1 299L1029.3 301.8M1021.3 301.6L1022.2 304.5M1014.3 303.5L1015 306.4M1007.2 304.6L1007.5 307.6M1000 301L1000 308M992.8 304.6L992.5 307.6M985.7 303.5L985 306.4M978.7 301.6L977.8 304.5M971.9 299L970.7 301.8M967.5 292.3L964 298.4M959.4 291.8L957.7 294.2M953.8 287.3L951.8 289.5M948.7 282.2L946.5 284.2M944.2 276.6L941.8 278.3M943.7 268.5L937.6 272M937 264.1L934.2 265.3M934.4 257.3L931.5 258.2M932.5 250.3L929.6 251M931.4 243.2L928.4 243.5M935 236L928 236M931.4 228.8L928.4 228.5M932.5 221.7L929.6 221M934.4 214.7L931.5 213.8M937 207.9L934.2 206.7M943.7 203.5L937.6 200M944.2 195.4L941.8 193.7M948.7 189.8L946.5 187.8M953.8 184.7L951.8 182.5M959.4 180.2L957.7 177.8M967.5 179.7L964 173.6M971.9 173L970.7 170.2M978.7 170.4L977.8 167.5M985.7 168.5L985 165.6M992.8 167.4L992.5 164.4" stroke="#8f8276" stroke-width="1.2"/>
+    <text x="1000" y="183" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.5" fill="#fff">NOW</text>
+    <text font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.3" fill="#8f8276"><textPath xlink:href="#ring" startOffset="31.8">NOT NOW · NOT NOW · NOT NOW · NOT NOW</textPath></text>
+    <g class="hh" style="transform:rotate(-10deg)"><path d="M1000 246V201.96" stroke="#2b2521" stroke-width="5" stroke-linecap="round"/></g>
+    <g class="mh" style="transform:rotate(12deg)"><path d="M1000 246V187.16" stroke="#2b2521" stroke-width="3" stroke-linecap="round"/></g>
+    <circle cx="1000" cy="236" r="5" fill="#a96660"/><circle cx="1000" cy="236" r="2" fill="#fffdf8"/>
+    <rect class="wd" style="animation-delay:1.20s" x="912" y="331.6" width="16" height="18.4" rx="2" fill="#6d6259" opacity="0.45"/>
+<text x="920" y="364" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#6d6259">M</text><rect class="wd" style="animation-delay:1.26s" x="938" y="340.3" width="16" height="9.7" rx="2" fill="#6d6259" opacity="0.45"/>
+<text x="946" y="364" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#6d6259">T</text><rect class="wd" style="animation-delay:1.32s" x="964" y="343.2" width="16" height="6.8" rx="2" fill="#6d6259" opacity="0.45"/>
+<text x="972" y="364" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#6d6259">W</text><rect class="wd" style="animation-delay:1.38s" x="990" y="331.6" width="16" height="18.4" rx="2" fill="#6d6259" opacity="0.45"/>
+<text x="998" y="364" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#6d6259">T</text><rect class="wd" style="animation-delay:1.44s" x="1016" y="323" width="16" height="27" rx="2" fill="#a96660" opacity="1"/>
+<text x="1024" y="364" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#a96660">F</text><rect class="wd" style="animation-delay:1.50s" x="1042" y="335.5" width="16" height="14.5" rx="2" fill="#6d6259" opacity="0.45"/>
+<text x="1050" y="364" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#6d6259">S</text><rect class="wd" style="animation-delay:1.56s" x="1068" y="336.4" width="16" height="13.6" rx="2" fill="#6d6259" opacity="0.45"/>
+<text x="1076" y="364" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#6d6259">S</text>
+    <text x="1148" y="342" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1" fill="#6d6259">PEAK</text><text x="1148" y="356" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#a96660">FRI</text>
+  </g>
+
+  <g class="panelIn" style="animation-delay:.45s">
+    <rect x="28" y="400" width="600" height="236" rx="12" fill="#fffdf8" stroke="#ded1c1"/>
+    <text x="52" y="428" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1.8" fill="#2b2521"><tspan font-weight="700">COUNTERS</tspan><tspan fill="#6d6259" letter-spacing="1"></tspan></text>
+  </g>
+  <g class="cellIn" style="animation-delay:0.70s"><text x="52" y="444" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#a96660">HYPERFOCUS RECORD</text>
+<rect x="52" y="456" width="22" height="34" rx="4" fill="#17191e"/>
+<g clip-path="url(#od0)"><use class="roll" style="animation-delay:0.90s;transform:translateY(-986px)" xlink:href="#dstrip" x="63" y="482" fill="#f4f2ed"/></g>
+<rect x="52" y="456" width="22" height="34" rx="4" fill="url(#wheelShade)"/>
+<text x="52" y="508" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d6259">days in a row</text></g><g class="cellIn" style="animation-delay:0.78s"><text x="244" y="444" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#a96660">OUTPUT</text>
+<rect x="244" y="456" width="22" height="34" rx="4" fill="#17191e"/>
+<g clip-path="url(#od1)"><use class="roll" style="animation-delay:1.02s;transform:translateY(-646px)" xlink:href="#dstrip" x="255" y="482" fill="#f4f2ed"/></g>
+<rect x="244" y="456" width="22" height="34" rx="4" fill="url(#wheelShade)"/><rect x="269" y="456" width="22" height="34" rx="4" fill="#17191e"/>
+<g clip-path="url(#od1)"><use class="roll" style="animation-delay:1.02s;transform:translateY(-714px)" xlink:href="#dstrip" x="280" y="482" fill="#f4f2ed"/></g>
+<rect x="269" y="456" width="22" height="34" rx="4" fill="url(#wheelShade)"/>
+<text x="244" y="508" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d6259">contributions · 12 mo</text></g><g class="cellIn" style="animation-delay:0.86s"><text x="436" y="444" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#a96660">SHOWED UP</text>
+<rect x="436" y="456" width="22" height="34" rx="4" fill="#17191e"/>
+<g clip-path="url(#od2)"><use class="roll" style="animation-delay:1.14s;transform:translateY(-408px)" xlink:href="#dstrip" x="447" y="482" fill="#f4f2ed"/></g>
+<rect x="436" y="456" width="22" height="34" rx="4" fill="url(#wheelShade)"/><rect x="461" y="456" width="22" height="34" rx="4" fill="#17191e"/>
+<g clip-path="url(#od2)"><use class="roll" style="animation-delay:1.14s;transform:translateY(-986px)" xlink:href="#dstrip" x="472" y="482" fill="#f4f2ed"/></g>
+<rect x="461" y="456" width="22" height="34" rx="4" fill="url(#wheelShade)"/>
+<text x="436" y="508" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d6259">active days</text></g><g class="cellIn" style="animation-delay:0.94s"><text x="52" y="540" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#a96660">DOPAMINE HITS</text>
+<rect x="52" y="552" width="22" height="34" rx="4" fill="#17191e"/>
+<g clip-path="url(#od3)"><use class="roll" style="animation-delay:1.26s;transform:translateY(-680px)" xlink:href="#dstrip" x="63" y="578" fill="#f4f2ed"/></g>
+<rect x="52" y="552" width="22" height="34" rx="4" fill="url(#wheelShade)"/>
+<text x="52" y="604" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d6259">stars earned</text></g><g class="cellIn" style="animation-delay:1.02s"><text x="244" y="540" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#a96660">NOTICED BY</text>
+<rect x="244" y="552" width="22" height="34" rx="4" fill="#17191e"/>
+<g clip-path="url(#od4)"><use class="roll" style="animation-delay:1.38s;transform:translateY(-680px)" xlink:href="#dstrip" x="255" y="578" fill="#f4f2ed"/></g>
+<rect x="244" y="552" width="22" height="34" rx="4" fill="url(#wheelShade)"/>
+<text x="244" y="604" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d6259">followers</text></g><g class="cellIn" style="animation-delay:1.10s"><text x="436" y="540" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#a96660">STILL HERE</text>
+<rect x="436" y="552" width="22" height="34" rx="4" fill="#17191e"/>
+<g clip-path="url(#od5)"><use class="roll" style="animation-delay:1.50s;transform:translateY(-748px)" xlink:href="#dstrip" x="447" y="578" fill="#f4f2ed"/></g>
+<rect x="436" y="552" width="22" height="34" rx="4" fill="url(#wheelShade)"/>
+<text x="436" y="604" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d6259">years on GitHub</text></g>
+
+  <g class="panelIn" style="animation-delay:.55s">
+    <rect x="648" y="400" width="524" height="236" rx="12" fill="#fffdf8" stroke="#ded1c1"/>
+    <text x="672" y="428" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1.8" fill="#2b2521"><tspan font-weight="700">DOPAMINE BY SOURCE</tspan><tspan fill="#6d6259" letter-spacing="1">  ·  language share</tspan></text>
+  </g>
+  <g class="cellIn" style="animation-delay:1.00s">
+<circle cx="680" cy="452" r="9" fill="#da5b0b"/><circle cx="680" cy="452" r="9" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<text x="698" y="456.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="13" fill="#2b2521">Jupyter Notebook</text>
+<rect x="842" y="448" width="250" height="8" rx="4" fill="#e7ddd0"/>
+<rect class="bar" style="animation-delay:1.10s" x="842" y="448" width="250" height="8" rx="4" fill="#da5b0b"/>
+<text x="1148" y="456.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#2b2521">82%</text></g><g class="cellIn" style="animation-delay:1.10s">
+<circle cx="680" cy="485" r="9" fill="#f34b7d"/><circle cx="680" cy="485" r="9" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<text x="698" y="489.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="13" fill="#2b2521">C++</text>
+<rect x="842" y="481" width="250" height="8" rx="4" fill="#e7ddd0"/>
+<rect class="bar" style="animation-delay:1.20s" x="842" y="481" width="19.3" height="8" rx="4" fill="#f34b7d"/>
+<text x="1148" y="489.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#2b2521">6%</text></g><g class="cellIn" style="animation-delay:1.20s">
+<circle cx="680" cy="518" r="9" fill="#3178c6"/><circle cx="680" cy="518" r="9" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<text x="698" y="522.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="13" fill="#2b2521">TypeScript</text>
+<rect x="842" y="514" width="250" height="8" rx="4" fill="#e7ddd0"/>
+<rect class="bar" style="animation-delay:1.30s" x="842" y="514" width="10.2" height="8" rx="4" fill="#3178c6"/>
+<text x="1148" y="522.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#2b2521">3%</text></g><g class="cellIn" style="animation-delay:1.30s">
+<circle cx="680" cy="551" r="9" fill="#f1e05a"/><circle cx="680" cy="551" r="9" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<text x="698" y="555.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="13" fill="#2b2521">JavaScript</text>
+<rect x="842" y="547" width="250" height="8" rx="4" fill="#e7ddd0"/>
+<rect class="bar" style="animation-delay:1.40s" x="842" y="547" width="8.4" height="8" rx="4" fill="#f1e05a"/>
+<text x="1148" y="555.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#2b2521">3%</text></g><g class="cellIn" style="animation-delay:1.40s">
+<circle cx="680" cy="584" r="9" fill="#663399"/><circle cx="680" cy="584" r="9" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<text x="698" y="588.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="13" fill="#2b2521">CSS</text>
+<rect x="842" y="580" width="250" height="8" rx="4" fill="#e7ddd0"/>
+<rect class="bar" style="animation-delay:1.50s" x="842" y="580" width="8.3" height="8" rx="4" fill="#663399"/>
+<text x="1148" y="588.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#2b2521">3%</text></g>
+
+  <rect width="1200" height="660" fill="url(#grain)" opacity="0.036"/>
+  <g class="toast"><g transform="translate(916 54)"><rect width="262" height="66" rx="14" fill="#fffaf2"/><rect x="1" y="7" width="260" height="66" rx="14" fill="#4a3f30" opacity="0.055999999999999994"/>
+<rect x="0" y="3" width="262" height="66" rx="14" fill="#4a3f30" opacity="0.08"/>
+<rect width="262" height="66" rx="14" fill="#fffdf8" fill-opacity="0.97" stroke="#ded1c1"/>
+<path d="M14 0.5H248" stroke="#ffffff" stroke-opacity="0"/><g transform="translate(13 14) scale(1.083)"><rect width="24" height="24" rx="6" fill="#d99a91"/><rect width="24" height="12" rx="6" fill="#fff" opacity="0.12"/><path d="M12 5.2c-3 0-4.6 2.2-4.6 5v3.4L6 16h12l-1.4-2.4v-3.4c0-2.8-1.6-5-4.6-5z" fill="#fff"/><circle cx="12" cy="17.8" r="1.6" fill="#fff"/></g>
+<text x="50" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="0.6" fill="#75695f">REMINDER</text>
+<text x="250" y="24" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="10.5" fill="#75695f">now</text>
+<text x="50" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#2c2622">Drink some water</text>
+<text x="50" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="12" fill="#75695f">Snoozed 6 times</text></g></g>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="659" rx="14" fill="none" stroke="#ded1c1"/>
+</svg>
