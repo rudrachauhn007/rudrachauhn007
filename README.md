@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center"><b>Computer Engineering student at BVM, Anand, Gujarat, India. Research Intern (Machine Learning) at SAC, ISRO, from December 2026.</b></p>
+<p align="center"><b>Final Year Computer Engineering student at BVM, Anand, Gujarat, India. Research Intern (Machine Learning) at Space Application Centre , ISRO.</b></p>
 <p align="center">
 <a href="https://www.linkedin.com/in/rudra-chauhan-cr7/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-badge-dark.svg"><img alt="LinkedIn" height="28" src="./assets/linkedin-badge-light.svg"></picture></a>
 &nbsp;
@@ -60,7 +60,7 @@ Outside projects I do competitive programming. I am a two-time ICPC Asia Regiona
 </picture>
 </p>
 
-<p align="center"><sub><a href="https://codeforces.com/profile/rudrachauhan007">Codeforces</a> · <a href="https://leetcode.com/u/rudrachauhan007/">LeetCode</a> · the Codeforces streak counts consecutive days with at least one submission.</sub></p>
+<p align="center"><sub><a href="https://codeforces.com/profile/rudrachauhan007">Codeforces</a> · <a href="https://leetcode.com/u/rudrachauhan007/">LeetCode</a></p>
 
 #### Certifications and achievements
 
