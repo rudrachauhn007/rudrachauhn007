@@ -8,6 +8,8 @@
 <p align="center"><i>Turning ideas into intelligent solutions and making something great through Computer Vision, RAG pipelines, Deep Learning, and scalable web applications.</i></p>
 <p align="center"><b>Final Year Computer Engineering student at BVM, Anand, Gujarat, India. Research Intern (Machine Learning) at Space Applications Centre (ISRO).</b></p>
 <p align="center">
+<a href="https://chauhanrudracr7portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-badge-dark.svg"><img alt="Portfolio" height="28" src="./assets/portfolio-badge-light.svg"></picture></a>
+&nbsp;
 <a href="https://www.linkedin.com/in/rudra-chauhan-cr7/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-badge-dark.svg"><img alt="LinkedIn" height="28" src="./assets/linkedin-badge-light.svg"></picture></a>
 &nbsp;
 <a href="mailto:cr7chauhanrudra@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/email-badge-dark.svg"><img alt="Email" height="28" src="./assets/email-badge-light.svg"></picture></a>
@@ -35,7 +37,7 @@ Outside projects I do competitive programming. I am a two-time ICPC Asia Regiona
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 104 contributions on 30 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 9 days, 0 stars, 0 followers, 2 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 7%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 105 contributions on 30 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 9 days, 0 stars, 0 followers, 2 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 7%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
