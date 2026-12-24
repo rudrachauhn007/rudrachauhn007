@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Rudra Chauhan:  Avid Learner ,Competitive Programmer, AI/ML Enthusiast &amp; Full-Stack Engineer. Turning ideas into intelligent solutions and making something great through Computer Vision, RAG pipelines, Deep Learning, and scalable web applications." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Rudra Chauhan: Competitive Programmer, AI/ML Enthusiast &amp; Full-Stack Engineer. Turning ideas into intelligent solutions and making something great through Computer Vision, RAG pipelines, Deep Learning, and scalable web applications." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -35,7 +35,7 @@ Outside projects I do competitive programming. I am a two-time ICPC Asia Regiona
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 101 contributions on 30 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 9 days, 0 stars, 0 followers, 2 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 6%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 102 contributions on 30 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 9 days, 0 stars, 0 followers, 2 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 7%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
