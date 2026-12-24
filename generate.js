@@ -4,7 +4,7 @@ const { spawnSync } = require('node:child_process');
 
 const LOGIN = 'rudrachauhn007';
 const DISPLAY_NAME = 'Rudra Chauhan';
-const HEADLINE = 'Machine learning & full-stack engineer. I build computer vision systems, RAG pipelines and web apps that ship to real users.';
+const HEADLINE = 'Avid Learner, Competetive programmar,Machine learning & full-stack engineer. I build computer vision systems, RAG pipelines and web apps that ship to real users.';
 const SELECTED_REPOS = ['RAG-PIPELINE-ADITYA-BIRLA', 'body_tracking', 'MY_PORTFOLIO'];
 // Shown when a repo has no description on GitHub.
 const DESCRIPTION_FALLBACKS = {
