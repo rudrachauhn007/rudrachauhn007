@@ -4,7 +4,12 @@ const { spawnSync } = require('node:child_process');
 
 const LOGIN = 'rudrachauhn007';
 const DISPLAY_NAME = 'Rudra Chauhan';
-const HEADLINE = 'Machine learning & full-stack engineer. I build computer vision systems, RAG pipelines and web apps that ship to real users.';
+const ROLES = 'Competitive Programmer, AI/ML Enthusiast & Full-Stack Engineer.';
+const PITCH =
+  'Turning ideas into intelligent solutions and making something great through Computer Vision, RAG pipelines, Deep Learning, and scalable web applications.';
+const HEADLINE = `${ROLES} ${PITCH}`; // full text: image alt text and the line under the hero
+// The hero image only has room for two short lines, so it gets a shorter version.
+const HERO_LINE = ROLES;
 const SELECTED_REPOS = ['RAG-PIPELINE-ADITYA-BIRLA', 'body_tracking', 'MY_PORTFOLIO'];
 // Shown when a repo has no description on GitHub.
 const DESCRIPTION_FALLBACKS = {
@@ -481,9 +486,10 @@ function renderReadme(profile, featured, numbers, cp, showCp) {
     picture(
       'adhd-hero-dark.svg',
       'adhd-hero-light.svg',
-      `${DISPLAY_NAME}: ${HEADLINE} A cinematic camera monitor locks focus on the name; the sticky note reads “what if I add RAG to this?”`
+      `${DISPLAY_NAME}: ${HEADLINE}`
     ),
     '',
+    `<p align="center"><i>${htmlEscape(PITCH)}</i></p>`,
     '<p align="center"><b>Computer Engineering student at BVM, Anand, Gujarat, India. Research Intern (Machine Learning) at SAC, ISRO, from December 2026.</b></p>',
     '<p align="center">',
     [
@@ -495,7 +501,7 @@ function renderReadme(profile, featured, numbers, cp, showCp) {
     '',
     '#### About',
     '',
-    'I am a B.Tech student in Computer Engineering at BVM, Anand (CGPA 8.97), and I spend most of my time on machine learning, computer vision and full-stack products. From December 2026 I am a machine learning research intern at the Space Applications Centre, ISRO.',
+    'I am a B.Tech student in Computer Engineering at BVM, Anand (CGPA 8.97), and I spend most of my time on competitive programming, machine learning, computer vision and full-stack products. Currently I am a machine learning research intern at the Space Applications Centre, ISRO.',
     '',
     'Earlier internships turned into things people use. At Ural Federal University I built a nuclear waste classifier and the frontend of a Digital Twin. At Invisible Fiction I built a physiotherapy tracker that is now part of their product. At AMUL I built an intern management platform that the IT department adopted.',
     '',
@@ -530,21 +536,44 @@ function renderReadme(profile, featured, numbers, cp, showCp) {
   ].join('\n');
 }
 
+// The last successful GitHub fetch is kept in .cache/ (git-ignored). If a later local run hits
+// GitHub's anonymous rate limit, it reuses that copy instead of failing. Other errors still fail.
+const CACHE_FILE = path.join(__dirname, '.cache', 'github-data.json');
+
+async function githubData() {
+  try {
+    const [activity, repos] = await Promise.all([activityData(), publicRepositories()]);
+    await fs.mkdir(path.dirname(CACHE_FILE), { recursive: true });
+    await fs.writeFile(CACHE_FILE, JSON.stringify({ activity, repos }), 'utf8');
+    return { activity, repos };
+  } catch (error) {
+    if (!/rate limit/i.test(error.message)) throw error;
+    let cached;
+    try {
+      cached = JSON.parse(await fs.readFile(CACHE_FILE, 'utf8'));
+    } catch {
+      throw error;
+    }
+    console.warn('GitHub rate limit reached; using the cached data from the last successful run.');
+    return cached;
+  }
+}
+
 async function main() {
-  const [{ adhdNumbers, heroSvg, signalSvg, slateSvg }, { cpStatsSvg }, { stackSvg, certRowSvg }, activity, allRepos, cp] = await Promise.all([
+  const [{ adhdNumbers, heroSvg, signalSvg, slateSvg }, { cpStatsSvg }, { stackSvg, certRowSvg }, github, cp] = await Promise.all([
     import('./src/adhd-art.mjs'),
     import('./src/cp-stats.mjs'),
     import('./src/extras.mjs'),
-    activityData(),
-    publicRepositories(),
+    githubData(),
     competitiveStats(),
   ]);
+  const { activity, repos: allRepos } = github;
   const languages = languageShares(allRepos);
   const totalStars = allRepos.reduce((sum, repo) => sum + repo.stars, 0);
   const profile = {
     login: LOGIN.toLowerCase(),
     name: DISPLAY_NAME,
-    headline: HEADLINE,
+    headline: HERO_LINE,
     joinedYear: new Date(activity.createdAt).getUTCFullYear(),
     followers: activity.followers,
     totalStars,
