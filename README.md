@@ -37,7 +37,7 @@ Outside projects I do competitive programming. I am a two-time ICPC Asia Regiona
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 104 contributions on 29 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 9 days, 0 stars, 0 followers, 3 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 7%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 102 contributions on 28 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 8 days, 0 stars, 0 followers, 3 years on GitHub. Languages by bytes: Jupyter Notebook 78%, JavaScript 7%, C++ 6%, TypeScript 3%, CSS 3%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
@@ -59,7 +59,7 @@ Outside projects I do competitive programming. I am a two-time ICPC Asia Regiona
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cp-stats-dark.svg">
-  <img alt="Codeforces: 472 problems solved, rating 859 (max 895), longest streak 351 days. LeetCode: 314 problems solved (135 easy, 165 medium, 14 hard), contest rating 1558." src="./assets/cp-stats-light.svg" width="100%">
+  <img alt="Codeforces: 474 problems solved, rating 859 (max 895), longest streak 351 days. LeetCode: 314 problems solved (135 easy, 165 medium, 14 hard), contest rating 1558." src="./assets/cp-stats-light.svg" width="100%">
 </picture>
 </p>
 
